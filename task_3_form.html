@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donation Form</title>
+  <link rel="stylesheet" href="task_3_style.css" />
+</head>
+<body>
+  <div class="container">
+    <form id="donationForm">
+      <h2>Make a Donation</h2>
+
+      <label>Full Name *</label>
+      <input type="text" id="fullName" required />
+
+      <label>Email Address *</label>
+      <input type="email"placeholder="Enter Email" id="email" required />
+      <small id="emailError" class="error"></small>
+
+      <label>Phone Number *</label>
+      <input type="text" placeholder="Enter phone number"id="phone" required />
+      <small id="phoneError" class="error"></small>
+
+      <label>Password *</label>
+      <input type="password" placeholder="Create a secure password"id="password" required />
+
+      <label>Donation Amount *</label>
+      <div class="amount-box">
+       
+        <input type="number" placeholder="$   Enter Amount"id="amount" required />
+      </div>
+
+      <label>
+        <input type="checkbox" id="terms" required />
+        I agree to the Terms & Conditions *
+      </label>
+
+      <button type="submit">Donate Now</button>
+    </form>
+  </div>
+
+  <script src="task_3_valid.js"></script>
+</body>
+</html>
